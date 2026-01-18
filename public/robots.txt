@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://work-safe-360-8537470d.zappy5.app/sitemap.xml

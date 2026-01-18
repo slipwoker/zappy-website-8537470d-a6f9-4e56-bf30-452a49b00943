@@ -1,0 +1,44 @@
+# Work Safe 360 — Generative Engine Optimization Map
+
+> A טכנולוגיה ובינוי מלאכותי business.
+
+---
+
+## Pages
+
+### Home
+https://work-safe-360-8537470d.zappy5.app
+
+## Legal & Policy
+
+### Privacy Policy
+https://work-safe-360-8537470d.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://work-safe-360-8537470d.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://work-safe-360-8537470d.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Work Safe 360
+Work Safe 360 is a business in the טכנולוגיה ובינוי מלאכותי industry.
+
+## Target Audience
+ממוני בטיחות ואנשי מקצוע בתחום הבטיחות
+
+## Industry
+טכנולוגיה ובינוי מלאכותי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://work-safe-360-8537470d.zappy5.app/sitemap.xml
+- **Robots.txt**: https://work-safe-360-8537470d.zappy5.app/robots.txt
